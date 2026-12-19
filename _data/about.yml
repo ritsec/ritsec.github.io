@@ -52,14 +52,6 @@ sections:
           linkedin: michaelabrenner2004
           email: ists@ritsec.club
           other:
-      - name: Lukas Peters
-        position: IRSeC Competition Architect
-        grad_year: 26
-        avatar: "assets/images/2026eboard/lukasp.jpg"
-        socials:
-          linkedin: lukasmp
-          email: irsec@ritsec.club
-          other:
       - name: Jake Miksiewicz
         position: Treasurer
         grad_year: 29
@@ -68,6 +60,12 @@ sections:
           linkedin: jake-miksiewicz-ba5596286
           email: treasurer@ritsec.club
           other:
+      - name: Nolan Zink
+        position: Junior Treasurer
+        grad_year: 29
+        avatar: "assets/images/2026eboard/nolanz.jpg"
+        socials:
+          linkedin: nolan-zink
       - name: Naomi Arias Rios
         position: Secretary
         grad_year: 29

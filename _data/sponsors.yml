@@ -44,6 +44,10 @@ sections:
           image: /assets/images/sponsors/miscreants.svg
           url: https://www.miscreants.co/
 
+        - title: QED
+          image: /assets/images/sponsors/QED.jpg
+          url: https://qedsec.io/
+
       Silver:
         - title: Crowdstrike
           image: /assets/images/sponsors/crowdstrike.png
@@ -53,13 +57,9 @@ sections:
           image: /assets/images/sponsors/fm.png
           url: https://www.fm.com/
 
-        - title: Travelers Insurance
-          image: /assets/images/sponsors/travelers.png
-          url: https://www.travelers.com/ 
-
-        - title: Mindex
-          image: /assets/images/sponsors/mindex.jpeg
-          url: https://www.mindex.com/
+        - title: Doyensec
+          image: /assets/images/sponsors/Doyensec.svg
+          url: https://doyensec.com/
           
       Educational:
         - title: Palo Alto Networks
@@ -77,12 +77,4 @@ sections:
         - title: SkillBit (Formerly MetaCTF)
           image: /assets/images/sponsors/skillbit.png
           url: https://skillbit.com/
-
-        - title: No Starch Press
-          image: /assets/images/sponsors/nostarchpress.png
-          url: https://nostarch.com/
-
-        - title: Fortra
-          image: /assets/images/sponsors/fortra-logo-forest-green.png
-          url: https://fortra.com/
 
